@@ -1,0 +1,3 @@
+Welcome to the android-based-autobalance-robot wiki!
+This idea comes from my old phone.Since I have an old android phone which has many sensors,I want to add two wheels on it and make it a robot.I think it will be interest.
+First I use stm32f103 as a controller to the motor,and it has a slave usb port.I want to use usb to communicate between stm32 and Android phone,because it's cheap and stable.I will make stm32f103 as a hid-device,so I don't need any driver on Windows computer or Android Phone.
